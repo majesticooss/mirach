@@ -1,1 +1,1 @@
-# mirach
+# majestico.co
